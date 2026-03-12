@@ -16,12 +16,6 @@ On the top right of this page (or any page belonging to this repository), you wi
 4. Make sure the visibility of your new repository is set to `Public`
 5. Click on the green button saying `Create repository`
 
-Once you have completed step `5.`, you will be directed to the home page of your own repository. Creating your repository will automatically trigger a process that cleans up your repository, removing files that are not relevant to your personal clone of the template repository (such as our [license](https://github.com/SSLIS/gh-pages-about-me/blob/main/LICENSE) or [code of conduct](https://github.com/SSLIS/gh-pages-about-me/blob/main/CODE_OF_CONDUCT.md)). This process takes a bit of time (usually less than a minute), and results in your repository's first new version (or: `commit`). 
-
-We recommend that you wait to go to the next step until this process is finished. Just refresh the home page of your repository a few times, until you notice the change (fewer files in your repository, and some dummy text in your README file). If you are unsure whether this process is finished or not, go to the `Actions` tab, where you should find one workflow listed, called `first time setup of repo`. If this workflow is preceded by an orange dot, the process is still running. When it is finished, this dot will become a grey circle with a slash in the middle, as shown here: 
-
-<img width="1261" alt="Screenshot 2024-03-10 at 16 50 56" src="https://github.com/SSLIS/gh-pages-about-me/assets/7235631/d24f5122-4571-4fad-ad25-cf81c2bd5a01">
-
 **Note**: Step `4.` is crucial, because at the moment GitHub does not allow you to publish a website (using GitHub Pages) based on a private repository (at least: without a GitHub Pro subscription). Thankfully, it's quite easy to turn a private repository into a public one, and vice versa. If the repository you'd like to publish your website from is currently set to 'private', just go to your repository's GitHub page, navigate to `Settings`, scroll all the way down to the `Danger Zone` section, click on `Change visibility`, and follow GitHub's security prompts. 
 
 # Download the template onto your computer
